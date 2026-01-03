@@ -1,0 +1,1 @@
+from log_logic import log_user_info
