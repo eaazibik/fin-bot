@@ -1,0 +1,3 @@
+# Minimal requirements for the demo
+# None required for the pure-Python mock demo, but include common packages for extension
+requests
